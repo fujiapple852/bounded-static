@@ -9,6 +9,14 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+### Changed
+
+### Removed
+
+## [bounded-static-0.9.0] & [bounded-static-derive-0.9.0] - 2026-12-11
+
+### Added
+
 - Added optional support for 3rd party `jiff` crate
 
 ### Changed
@@ -134,6 +142,10 @@ the `ahash` feature flag.
 ### Added
 
 - Initial release of `bounded-static` and `bounded-static-derive`
+
+[bounded-static-0.9.0]: https://github.com/fujiapple852/bounded-static/compare/bounded-static-0.8.0...bounded-static-0.9.0
+
+[bounded-static-derive-0.9.0]: https://github.com/fujiapple852/bounded-static/compare/bounded-static-0.8.0...bounded-static-derive-0.9.0
 
 [bounded-static-0.8.0]: https://github.com/fujiapple852/bounded-static/compare/bounded-static-0.7.0...bounded-static-0.8.0
 
