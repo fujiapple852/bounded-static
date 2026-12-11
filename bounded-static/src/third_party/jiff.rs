@@ -14,8 +14,8 @@ macros::make_copy_impl!(jiff::tz::AmbiguousOffset);
 macros::make_copy_impl!(jiff::tz::AmbiguousTimestamp);
 macros::make_copy_impl!(jiff::tz::Dst);
 macros::make_copy_impl!(jiff::tz::Offset);
-macros::make_clone_impl!(jiff::Zoned);
-macros::make_clone_impl!(jiff::tz::AmbiguousZoned);
+macros::make_clone_impl!(jiff::ZonedDateTime);
+macros::make_clone_impl!(jiff::tz::AmbiguousZonedDateTime);
 macros::make_clone_impl!(jiff::tz::TimeZone);
 
 #[cfg(test)]
@@ -55,8 +55,8 @@ mod tests {
     }
 
     #[test]
-    fn test_jiff_zoned() {
-        let value = jiff::Timestamp::UNIX_EPOCH.to_zoned(jiff::tz::TimeZone::UTC);
+    fn test_jiff_zoned_date_time() {
+        let value = jiff::Timestamp::UNIX_EPOCH.to_zoned_datetime(jiff::tz::TimeZone::UTC);
         let to_static = value.to_static();
         ensure_static(to_static);
     }
@@ -121,9 +121,9 @@ mod tests {
     }
 
     #[test]
-    fn test_jiff_tz_ambiguous_zoned() {
+    fn test_jiff_tz_ambiguous_zoned_date_time() {
         let datetime = jiff::civil::DateTime::default();
-        let value = jiff::tz::TimeZone::UTC.to_ambiguous_zoned(datetime);
+        let value = jiff::tz::TimeZone::UTC.to_ambiguous_zoned_datetime(datetime);
         let to_static = value.to_static();
         ensure_static(to_static);
     }
