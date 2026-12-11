@@ -5,7 +5,7 @@ use alloc::{
     vec::Vec,
 };
 
-use crate::{macros, IntoBoundedStatic, ToBoundedStatic};
+use crate::{IntoBoundedStatic, ToBoundedStatic, macros};
 
 /// Blanket [`ToBoundedStatic`] impl for converting `Cow<'a, T: ?Sized>` to `Cow<'static, T: ?Sized>`.
 impl<T> ToBoundedStatic for Cow<'_, T>

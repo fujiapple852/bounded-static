@@ -1,4 +1,4 @@
-use crate::{macros, IntoBoundedStatic, ToBoundedStatic};
+use crate::{IntoBoundedStatic, ToBoundedStatic, macros};
 
 /// Blanket [`ToBoundedStatic`] impl for converting `HashMap<K, V>` to `HashMap<K, V>: 'static`.
 impl<K, V, S> ToBoundedStatic for std::collections::HashMap<K, V, S>

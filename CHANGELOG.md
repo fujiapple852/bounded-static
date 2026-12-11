@@ -13,7 +13,7 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Changed
 
-- Increased MSRV to `1.71`
+- Increased MSRV to `1.85` and upgrade to Rust edition `2024`
 
 ### Removed
 
