@@ -2,6 +2,7 @@
 name = "bounded-static-derive"
 description = "Macro to derive ToBoundedStatic and IntoBoundedStatic traits"
 readme = "README.md"
+repository.workspace = true
 version.workspace = true
 rust-version.workspace = true
 edition.workspace = true

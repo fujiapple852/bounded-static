@@ -1,8 +1,8 @@
 use proc_macro2::TokenStream;
 use quote::{format_ident, quote};
 use syn::{
-    parse_quote, ConstParam, Field, GenericParam, Generics, Ident, Lifetime, PredicateType, Type,
-    TypeParam, WhereClause, WherePredicate,
+    ConstParam, Field, GenericParam, Generics, Ident, Lifetime, PredicateType, Type, TypeParam,
+    WhereClause, WherePredicate, parse_quote,
 };
 
 /// The method and trait bound for both traits we will generate.

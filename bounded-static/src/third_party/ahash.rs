@@ -1,4 +1,4 @@
-use crate::{macros, IntoBoundedStatic, ToBoundedStatic};
+use crate::{IntoBoundedStatic, ToBoundedStatic, macros};
 
 macros::make_clone_impl!(ahash::RandomState);
 

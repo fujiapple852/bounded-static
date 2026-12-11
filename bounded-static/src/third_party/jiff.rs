@@ -1,4 +1,4 @@
-use crate::{macros, IntoBoundedStatic, ToBoundedStatic};
+use crate::{IntoBoundedStatic, ToBoundedStatic, macros};
 
 macros::make_copy_impl!(jiff::SignedDuration);
 macros::make_copy_impl!(jiff::Span);
