@@ -1,4 +1,4 @@
-#![doc(html_root_url = "https://docs.rs/bounded-static/0.8.0")]
+#![doc(html_root_url = "https://docs.rs/bounded-static/0.9.0")]
 //! Provides the [`ToBoundedStatic`] and [`IntoBoundedStatic`] traits and [`ToStatic`] derive macro.
 //!
 //! As described in the [Common Rust Lifetime Misconceptions](https://github.com/pretzelhammer/rust-blog/blob/master/posts/common-rust-lifetime-misconceptions.md#2-if-t-static-then-t-must-be-valid-for-the-entire-program):
@@ -147,7 +147,7 @@
 //! To use the [`ToStatic`] macro you must enable the `derive` feature:
 //!
 //! ```yaml
-//! bounded-static = { version = "0.8.0", features = [ "derive" ] }
+//! bounded-static = { version = "0.9.0", features = [ "derive" ] }
 //! ```
 //!
 //! # Examples
@@ -180,7 +180,7 @@
 //! }
 //! ```
 //!
-//! [`ToStatic`]: https://docs.rs/bounded-static-derive/0.8.0/bounded_static_derive/derive.ToStatic.html
+//! [`ToStatic`]: https://docs.rs/bounded-static-derive/0.9.0/bounded_static_derive/derive.ToStatic.html
 #![warn(clippy::all, clippy::pedantic, clippy::nursery, rust_2018_idioms)]
 #![allow(clippy::missing_const_for_fn)]
 #![forbid(unsafe_code)]
