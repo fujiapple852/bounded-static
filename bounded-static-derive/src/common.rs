@@ -88,7 +88,7 @@ pub(super) fn make_target_generics(generics: &Generics, target: TargetTrait) -> 
         .map(|param| match param {
             GenericParam::Type(TypeParam { ident, .. }) => {
                 let target_bound = target.bound();
-                quote!(<#ident as #target_bound>::Static)
+                quote!(<#ident as ::bounded_static::#target_bound>::Static)
             }
             GenericParam::Lifetime(_) => quote!('static),
             GenericParam::Const(ConstParam { ident, .. }) => quote!(#ident),
@@ -206,13 +206,13 @@ fn make_static_generic_predicates(generics: &Generics, target: TargetTrait) -> V
                 let target_bound = target.bound();
                 match find_predicate(generics.where_clause.as_ref(), var) {
                     None if param_ty_bounds.is_empty() => None,
-                    None => Some(parse_quote!(<#var as #target_bound>::Static: #param_ty_bounds)),
+                    None => Some(parse_quote!(<#var as ::bounded_static::#target_bound>::Static: #param_ty_bounds)),
                     Some(predicate_ty) => {
                         let predicate_bounds = &predicate_ty.bounds;
                         if param_ty_bounds.is_empty() {
-                            Some(parse_quote!(<#var as #target_bound>::Static: #predicate_bounds))
+                            Some(parse_quote!(<#var as ::bounded_static::#target_bound>::Static: #predicate_bounds))
                         } else {
-                            Some(parse_quote!(<#var as #target_bound>::Static: #param_ty_bounds + #predicate_bounds))
+                            Some(parse_quote!(<#var as ::bounded_static::#target_bound>::Static: #param_ty_bounds + #predicate_bounds))
                         }
                     }
                 }
